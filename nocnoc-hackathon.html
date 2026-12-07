@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NocNoc Hackathon — แนวคิดระบบแนะนำสินค้าเฟอร์นิเจอร์เฉพาะบุคคลด้วย Crepe Cake Model และ NocNoc Room"
+    />
+    <meta name="theme-color" content="#111110" />
+    <title data-th="Crepe Cake Model — NocNoc Hackathon" data-en="Crepe Cake Model — NocNoc Hackathon">Crepe Cake Model — NocNoc Hackathon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header case-header">
+      <a class="brand" href="index.html#home" aria-label="กลับไปหน้าแรก">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>PHICHAYAPORN<br />MANEEKONGRIT</span>
+      </a>
+      <nav class="site-nav case-nav" aria-label="เมนูหน้านี้">
+        <a href="index.html#work">ผลงาน</a>
+        <a href="#project-details">รายละเอียด</a>
+        <a href="#model">โมเดล</a>
+      </nav>
+      <a class="availability" href="index.html#contact"><span></span> LET’S CONNECT</a>
+    </header>
+
+    <main class="case-main section-wrap">
+      <a class="case-back" href="index.html#work"><span aria-hidden="true">←</span> กลับไปหน้าผลงาน</a>
+
+      <section class="case-hero" aria-labelledby="case-title">
+        <p class="case-kicker">NOCNOC HACKATHON · NOCNOC</p>
+        <h1 class="nocnoc-title" id="case-title">Crepe Cake <span>Model</span></h1>
+        <p class="case-lead">
+          แนวคิดระบบแนะนำสินค้าแบบเฉพาะบุคคล ผสานพฤติกรรมผู้ใช้กับข้อมูลสินค้า
+          และนำเสนอไอเดียผ่านฟีดกับห้องตัวอย่างเฟอร์นิเจอร์ 3D ใน NocNoc Room
+        </p>
+
+        <dl class="case-meta">
+          <div>
+            <dt>Competition</dt>
+            <dd>NocNoc Hackathon</dd>
+          </div>
+          <div>
+            <dt>Organization</dt>
+            <dd>NocNoc</dd>
+          </div>
+          <div>
+            <dt>Innovation</dt>
+            <dd>Personalized Recommendations · NocNoc Room</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="case-overview" id="project-details">
+        <h2>ภาพรวมแนวคิด</h2>
+        <p>
+          Crepe Cake Model คือแนวคิดระบบแนะนำสินค้าแบบ Personalized ที่รวมโมเดลหลายแบบ
+          เข้าด้วยกัน เพื่อเสนอสินค้าให้ตรงกับความสนใจและความต้องการของผู้ใช้มากขึ้น
+          ผลลัพธ์นำเสนอเป็นฟีดแนะนำสินค้า และเชื่อมกับ NocNoc Room ซึ่งเป็นแนวคิดห้อง
+          ตัวอย่างพร้อมเฟอร์นิเจอร์ 3D ให้ผู้ใช้เห็นสินค้าในบริบทของการตกแต่งบ้าน
+        </p>
+      </section>
+
+      <div class="case-grid">
+        <section class="case-section">
+          <h2><span>01</span> ข้อมูลที่ใช้</h2>
+          <ul>
+            <li><strong>ข้อมูลผู้ใช้:</strong> ประวัติซื้อและค้นหา การคลิก คะแนนหรือรีวิว และข้อมูลประชากร</li>
+            <li><strong>ข้อมูลผลิตภัณฑ์:</strong> หมวดหมู่ คุณลักษณะ สี ขนาด วัสดุ ราคา รีวิว และคะแนนสินค้า</li>
+            <li><strong>ข้อมูลปฏิสัมพันธ์:</strong> การคลิกดูสินค้า การเข้าชม การเพิ่มลงตะกร้า และการซื้อ</li>
+            <li><strong>ข้อมูลบริบท:</strong> เวลา สถานที่ และอุปกรณ์ที่ใช้ เพื่อช่วยปรับคำแนะนำตามสถานการณ์</li>
+          </ul>
+        </section>
+
+        <section class="case-section">
+          <h2><span>02</span> Crepe Cake Model</h2>
+          <p>
+            เอกสารอธิบายโมเดลแบบ Stacked Generalization ที่นำผลจากวิธีแนะนำหลายแบบ
+            มาประกอบกัน เพื่อเพิ่มความเกี่ยวข้องของสินค้าที่แสดงต่อผู้ใช้
+          </p>
+          <ul>
+            <li><strong>Content-based filtering:</strong> ใช้คุณลักษณะสินค้าและความสนใจของผู้ใช้ โดยระบุ CNNs และ LSTM ในเอกสาร</li>
+            <li><strong>User-based collaborative filtering:</strong> ใช้ Cosine Similarity เพื่อค้นหาผู้ใช้ที่มีรูปแบบความสนใจใกล้กัน</li>
+            <li><strong>Item-based collaborative filtering:</strong> ใช้ Matrix Factorization เพื่อค้นหาความสัมพันธ์ระหว่างสินค้า</li>
+          </ul>
+          <p>
+            การรวมหลายชั้นมีเป้าหมายให้ระบบใช้ได้ทั้งข้อมูลคุณลักษณะสินค้าและรูปแบบ
+            ปฏิสัมพันธ์ที่เกิดขึ้นระหว่างผู้ใช้กับสินค้า
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2><span>03</span> การเตรียมข้อมูล</h2>
+          <p>
+            แนวทางในเอกสารเริ่มจากสำรวจข้อมูลและสถิติเบื้องต้น ตรวจค่าที่หายไป
+            ทำให้รูปแบบข้อมูลสอดคล้องกัน และตรวจข้อมูลผิดปกติ
+          </p>
+          <ul>
+            <li>จัดการ missing values ด้วยการลบหรือแทนค่าตามความเหมาะสมของข้อมูล</li>
+            <li>ปรับหน่วยและรูปแบบให้เป็นมาตรฐาน รวมถึงทำ Normalization หรือ Standardization</li>
+            <li>แปลงข้อมูลหมวดหมู่ด้วย Label Encoding</li>
+            <li>เลือกหรือลดจำนวนคุณลักษณะ โดยเอกสารยกตัวอย่าง PCA</li>
+            <li>แบ่งข้อมูลตัวอย่างเป็นชุดฝึกและชุดทดสอบ โดยระบุสัดส่วน 70/30 ในแนวทางหนึ่ง</li>
+          </ul>
+          <p>รายการเหล่านี้สรุปขั้นตอนที่เอกสารเสนอ ไม่ได้ยืนยันว่าทุกวิธีถูกใช้กับทุกโมเดล</p>
+        </section>
+
+        <section class="case-section">
+          <h2><span>04</span> NocNoc Room</h2>
+          <p>
+            NocNoc Room เป็นแนวคิดหน้าห้องตัวอย่างที่จัดวางเฟอร์นิเจอร์เป็นฉาก 3D
+            พร้อมแสดงสินค้าที่แนะนำในบริบทของห้อง ผู้ใช้จึงสำรวจทั้งตัวสินค้าและภาพรวม
+            การตกแต่ง แทนการดูรายการสินค้าแบบแยกชิ้นเพียงอย่างเดียว
+          </p>
+          <p>
+            ผลิตภัณฑ์ยังเสนอการแสดงคำแนะนำในฟีด และแนวคิดบริการออกแบบห้องเสมือน
+            ตามความสนใจของลูกค้า
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2><span>05</span> เป้าหมายและตัวชี้วัด</h2>
+          <ul>
+            <li>นำเสนอสินค้าให้ตรงกับความสนใจและงบประมาณของผู้ใช้มากขึ้น</li>
+            <li>ปรับปรุงประสบการณ์และความพึงพอใจในการค้นหาสินค้า</li>
+            <li>สนับสนุนการซื้อซ้ำและลดการละทิ้งตะกร้าสินค้า</li>
+            <li>ติดตาม Click-through Rate, Conversion Rate และ Average Order Value</li>
+            <li>วิเคราะห์กลุ่มลูกค้าเพื่อพัฒนาการตลาดและข้อเสนอเฉพาะบุคคล</li>
+          </ul>
+        </section>
+
+        <section class="case-section">
+          <h2><span>06</span> แนวคิดรายได้</h2>
+          <ul>
+            <li>โฆษณา Native และ Targeted ที่เกี่ยวข้องกับความสนใจด้านบ้านและการตกแต่ง</li>
+            <li>Affiliate Marketing และความร่วมมือกับร้านค้าออนไลน์</li>
+            <li>Subscription หรือ Membership สำหรับฟีเจอร์และสิทธิประโยชน์เพิ่มเติม</li>
+            <li>บริการออกแบบห้องเสมือนและคำแนะนำการจัดห้องเฉพาะบุคคล</li>
+          </ul>
+          <p>เป็นแนวคิดทางธุรกิจที่ระบุในเอกสาร ไม่ใช่การยืนยันว่าเปิดให้บริการแล้ว</p>
+        </section>
+
+        <section class="case-section case-section-wide">
+          <h2><span>07</span> ขอบเขตและสถานะ</h2>
+          <p>
+            หน้าโครงการนี้สรุปแนวคิด โมเดลแนะนำสินค้า ประเภทข้อมูล และขั้นตอนที่ระบุใน
+            NocNoc.docx เอกสารไม่ได้ให้ตัวเลขผลการทดสอบโมเดลหรือ URL สำหรับทดลองใช้งาน
+            จึงไม่ได้กล่าวอ้างถึงความแม่นยำหรือสถานะการเปิดใช้ระบบจริง
+          </p>
+          <p class="case-roadmap-note">
+            การใช้ข้อมูลประชากร สถานที่ และพฤติกรรมในระบบแนะนำควรออกแบบให้เก็บเท่าที่จำเป็น
+            โปร่งใสต่อผู้ใช้ และมีการคุ้มครองข้อมูลส่วนบุคคลอย่างเหมาะสม
+          </p>
+        </section>
+      </div>
+
+      <section class="case-built-with" id="model">
+        <h2>แนวคิดและเทคนิค</h2>
+        <div class="case-tags" aria-label="แนวคิดและเทคนิค">
+          <span>Personalized Recommendation</span>
+          <span>Stacked Generalization</span>
+          <span>CNN</span>
+          <span>LSTM</span>
+          <span>Cosine Similarity</span>
+          <span>Matrix Factorization</span>
+          <span>3D Virtual Room</span>
+          <span>E-commerce</span>
+        </div>
+      </section>
+
+      <section class="case-certificate" aria-labelledby="certificate-title">
+        <h2 id="certificate-title">เกียรติบัตร</h2>
+        <img
+          src="public/certificate/nocnoc-hackathon.jpg"
+          alt="เกียรติบัตรการเข้าร่วมกิจกรรม NocNoc Hackathon"
+          loading="lazy"
+        />
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap case-footer">
+      <span>© <span id="current-year">2026</span> PHICHAYAPORN MANEEKONGRIT</span>
+      <a href="index.html#work">กลับไปหน้าผลงาน ↑</a>
+    </footer>
+  </body>
+</html>

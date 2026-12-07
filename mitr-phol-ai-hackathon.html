@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AI Credit Scoring — a machine-learning approach to assessing sugarcane farmer credit grades for the MITR PHOL AI Hackathon YES Talent Camp."
+    />
+    <meta name="theme-color" content="#111110" />
+    <title data-th="การประเมินสินเชื่อด้วย AI — MITR PHOL AI Hackathon" data-en="AI Credit Scoring — MITR PHOL AI Hackathon">AI Credit Scoring — MITR PHOL AI Hackathon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header case-header">
+      <a class="brand" href="index.html#home" aria-label="Back to portfolio home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>PHICHAYAPORN<br />MANEEKONGRIT</span>
+      </a>
+      <nav class="site-nav case-nav" aria-label="Page navigation">
+        <a href="index.html#work">Projects</a>
+        <a href="#project-details">Details</a>
+        <a href="#model">Model</a>
+      </nav>
+      <a class="availability" href="index.html#contact"><span></span> LET’S CONNECT</a>
+    </header>
+
+    <main class="case-main section-wrap">
+      <a class="case-back" href="index.html#work"><span aria-hidden="true">←</span> Back to portfolio</a>
+
+      <section class="case-hero" aria-labelledby="case-title">
+        <p class="case-kicker">MITR PHOL AI HACKATHON · YES TALENT CAMP</p>
+        <h1 class="credit-title" id="case-title">AI Credit <span>Scoring</span></h1>
+        <p class="case-lead">
+          A data-driven approach to assess sugarcane farmer credit grades and support
+          faster, more consistent funding decisions.
+        </p>
+
+        <dl class="case-meta">
+          <div>
+            <dt>Competition</dt>
+            <dd>MITR PHOL AI Hackathon YES Talent Camp</dd>
+          </div>
+          <div>
+            <dt>Organization</dt>
+            <dd>Mitr Phol</dd>
+          </div>
+          <div>
+            <dt>Project</dt>
+            <dd>AI Credit Scoring</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="case-overview" id="project-details">
+        <h2>Project overview</h2>
+        <p>
+          The proposal explores how historical farmer and agricultural data can support
+          credit-grade assessment and funding decisions. It uses a two-part modeling
+          approach: identify Grade F cases and estimate grades for other farmers using
+          historical records and contextual agricultural features. The stated objective
+          is to help direct funding to suitable applicants while making assessment more
+          consistent and timely.
+        </p>
+      </section>
+
+      <div class="case-grid">
+        <section class="case-section">
+          <h2><span>01</span> Data and preparation</h2>
+          <p>
+            The deck describes farmer history data covering 2558–2567 (2015–2024),
+            including contract and actual cane deliveries, delivery ratios, prior funding,
+            repayments, remaining debt, grades, assets, and achievement goals.
+          </p>
+          <p>
+            Additional contextual features include El Niño and La Niña, inflation,
+            imports and exports, average sugar prices, burnt cane, rainfall, cane area,
+            and cane yield per field.
+          </p>
+          <p>
+            The preparation work includes type changes and correcting grade calculations
+            using rule-based criteria. Historical grade patterns and delivery continuity
+            are examined for feature engineering.
+          </p>
+        </section>
+
+        <section class="case-section" id="model">
+          <h2><span>02</span> Modeling approach</h2>
+          <h3 class="case-subheading">Grade F classifier</h3>
+          <p>
+            A classifier is proposed to identify Grade F cases using contract amount,
+            farmer assets, high-competition-zone status, average rainfall, and the previous
+            three years of delivery history.
+          </p>
+          <h3 class="case-subheading">Grader</h3>
+          <p>
+            A separate grading approach uses contract, assets, and the previous three
+            years of delivery history. The deck describes grade-specific training data
+            and comparison against a rule-based grade reference.
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2><span>03</span> Evaluation design</h2>
+          <p>
+            For the Grade F classifier, the deck describes an 80/20 train-test split using
+            Kalasin data, with Phu Wiang data used for validation. Grader evaluation is
+            presented separately, including comparison against actual grades and the
+            previous-year method.
+          </p>
+          <p>
+            The presentation includes evaluation charts and confusion matrices, but does
+            not provide readable numeric scores in its extracted text. No specific
+            accuracy figure is claimed here.
+          </p>
+        </section>
+
+        <section class="case-section">
+          <h2><span>04</span> Explainability</h2>
+          <p>
+            The proposal includes Explainable AI with SHAP to describe which features
+            influenced an individual prediction. This can help reviewers understand
+            model outputs alongside a farmer’s records rather than treating a score
+            as an unexplained decision.
+          </p>
+        </section>
+
+        <section class="case-section case-section-wide">
+          <h2><span>05</span> Future work and responsible use</h2>
+          <p>
+            The deck identifies additional data and evaluation of newer time-series
+            models, including TimesFM and Time-MoE, as future work. These are exploratory
+            directions and are not presented as completed model deployments.
+          </p>
+          <p class="case-roadmap-note">
+            Credit grades are decision-support signals, not a complete lending decision.
+            A real deployment would require validation across regions and time, monitoring
+            for data quality and bias, human review, and clear processes for correcting
+            source records and contesting outcomes.
+          </p>
+        </section>
+      </div>
+
+      <section class="case-built-with">
+        <h2>Project themes</h2>
+        <div class="case-tags" aria-label="Project themes">
+          <span>Credit Scoring</span>
+          <span>Machine Learning</span>
+          <span>Classification</span>
+          <span>Feature Engineering</span>
+          <span>Agricultural Data</span>
+          <span>Explainable AI · SHAP</span>
+          <span>Time Series · Future Work</span>
+        </div>
+      </section>
+
+      <section class="case-certificate" aria-labelledby="certificate-title">
+        <h2 id="certificate-title">เกียรติบัตร</h2>
+        <img
+          src="public/certificate/mirt-phol-ai-hackathon.jpg"
+          alt="เกียรติบัตรการเข้าร่วมกิจกรรม MITR PHOL AI Hackathon - YES Talent Camp"
+          loading="lazy"
+        />
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap case-footer">
+      <span>© <span id="current-year">2026</span> PHICHAYAPORN MANEEKONGRIT</span>
+      <a href="index.html#work">Back to all projects ↑</a>
+    </footer>
+  </body>
+</html>

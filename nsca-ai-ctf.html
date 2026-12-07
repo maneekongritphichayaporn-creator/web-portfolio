@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NCSA AI CTF — ประสบการณ์ใช้ Generative AI และ Prompt Engineering ช่วยวิเคราะห์โจทย์และค้นหา flag ใน CTF"
+    />
+    <meta name="theme-color" content="#111110" />
+    <title data-th="NCSA AI CTF — วิศวกรรมพรอมป์ต์สำหรับ CTF" data-en="NCSA AI CTF — Prompt Engineering for CTF">NCSA AI CTF — Prompt Engineering for CTF</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header case-header">
+      <a class="brand" href="index.html#home" aria-label="กลับไปหน้าแรก">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>PHICHAYAPORN<br />MANEEKONGRIT</span>
+      </a>
+      <nav class="site-nav case-nav" aria-label="เมนูหน้านี้">
+        <a href="index.html#work">ผลงาน</a>
+        <a href="#project-details">กิจกรรม</a>
+        <a href="#reflection">สิ่งที่ได้เรียนรู้</a>
+      </nav>
+      <a class="availability" href="index.html#contact"><span></span> LET’S CONNECT</a>
+    </header>
+
+    <main class="case-main section-wrap">
+      <a class="case-back" href="index.html#work"><span aria-hidden="true">←</span> กลับไปหน้าผลงาน</a>
+
+      <section class="case-hero" aria-labelledby="case-title">
+        <p class="case-kicker">NCSA · THNCA · CAPTURE THE FLAG</p>
+        <h1 id="case-title">NCSA AI <span>CTF</span></h1>
+        <p class="case-lead">
+          ทดลองใช้ Generative AI และ Prompt Engineering เป็นผู้ช่วยในการอ่านโจทย์
+          วิเคราะห์เบาะแส และค้นหา flag ในกิจกรรม CTF
+        </p>
+
+        <dl class="case-meta">
+          <div>
+            <dt>Activity</dt>
+            <dd>NCSA AI CTF</dd>
+          </div>
+          <div>
+            <dt>Organizations</dt>
+            <dd>NCSA · THNCA</dd>
+          </div>
+          <div>
+            <dt>Approach</dt>
+            <dd>Generative AI · Prompt Engineering</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="case-overview" id="project-details">
+        <h2>กิจกรรมนี้เกี่ยวกับอะไร</h2>
+        <p>
+          CTF เป็นรูปแบบกิจกรรมที่ให้ผู้เข้าร่วมแก้โจทย์ในสภาพแวดล้อมที่กำหนด
+          เพื่อค้นหา flag ที่ยืนยันการแก้โจทย์สำเร็จ
+          ในกิจกรรมนี้ได้ทดลองนำ Generative AI มาเป็นเครื่องมือช่วยคิด:
+          ให้บริบทของโจทย์อย่างชัดเจน ถามคำถามเจาะจง และใช้คำตอบเป็นแนวทาง
+          สำหรับตรวจสอบเบาะแสด้วยตนเอง
+        </p>
+      </section>
+
+      <div class="case-grid">
+        <section class="case-section">
+          <h2><span>01</span> ใช้ Prompt ช่วยวิเคราะห์โจทย์</h2>
+          <ul>
+            <li>สรุปสิ่งที่โจทย์ให้มาและระบุคำถามที่ต้องหาคำตอบ</li>
+            <li>ขอให้ AI ช่วยอธิบายแนวคิดหรือคำศัพท์ที่ยังไม่คุ้น</li>
+            <li>แบ่งปัญหาเป็นขั้นตอนย่อย แทนการขอคำตอบกว้าง ๆ ในครั้งเดียว</li>
+            <li>ใช้ข้อเสนอแนะเพื่อกำหนดสิ่งที่จะตรวจสอบต่อในโจทย์</li>
+          </ul>
+        </section>
+
+        <section class="case-section">
+          <h2><span>02</span> ตรวจสอบก่อนเชื่อคำตอบ</h2>
+          <p>
+            คำตอบจาก AI เป็นเพียงข้อเสนอสำหรับช่วยคิด ไม่ใช่หลักฐานยืนยันว่าแนวทางนั้นถูกต้อง
+            จึงต้องเทียบกับข้อมูลและเงื่อนไขที่โจทย์ให้ ทดลองตรวจสอบในขอบเขตของกิจกรรม
+            และยืนยันว่า flag ที่พบตรงตามรูปแบบที่กำหนด
+          </p>
+        </section>
+
+        <section class="case-section" id="reflection">
+          <h2><span>03</span> สิ่งที่ได้รับ</h2>
+          <ul>
+            <li>ฝึกเขียน Prompt ให้มีบริบท เป้าหมาย และคำถามที่ชัดเจน</li>
+            <li>เรียนรู้การใช้ AI เพื่อช่วยจัดระบบความคิดและสำรวจแนวทางแก้โจทย์</li>
+            <li>เห็นความสำคัญของการตรวจสอบคำตอบและไม่พึ่งพาผลลัพธ์จาก AI โดยตรง</li>
+            <li>ได้ฝึกเชื่อมการใช้เครื่องมือ AI เข้ากับการวิเคราะห์ปัญหาแบบเป็นขั้นตอน</li>
+          </ul>
+        </section>
+
+        <section class="case-section">
+          <h2><span>04</span> ความท้าทายและการพัฒนาครั้งต่อไป</h2>
+          <p>
+            ความท้าทายคือการให้ข้อมูลกับ AI ในระดับที่พอดี ถ้าบริบทไม่ครบ
+            คำตอบอาจกว้างหรือไม่ตรงโจทย์ และถ้ารับคำแนะนำโดยไม่ตรวจสอบ
+            ก็อาจเสียเวลาไปกับสมมติฐานที่ผิด
+          </p>
+          <p>
+            ครั้งต่อไปจะฝึกแยกโจทย์เป็นคำถามย่อย ให้ข้อมูลที่จำเป็นโดยไม่เปิดเผยข้อมูลอ่อนไหว
+            ตรวจสอบแต่ละข้อเสนอด้วยหลักฐานจากโจทย์ และจดบันทึกว่า Prompt แบบใดช่วยให้คิดต่อได้จริง
+          </p>
+        </section>
+      </div>
+
+      <section class="case-built-with">
+        <h2>แนวทางและทักษะ</h2>
+        <div class="case-tags" aria-label="แนวทางและทักษะของกิจกรรม">
+          <span>CTF</span>
+          <span>Generative AI</span>
+          <span>Prompt Engineering</span>
+          <span>Problem Solving</span>
+          <span>Verification</span>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer section-wrap case-footer">
+      <span>© <span id="current-year">2026</span> PHICHAYAPORN MANEEKONGRIT</span>
+      <a href="index.html#work">กลับไปหน้าผลงาน ↑</a>
+    </footer>
+  </body>
+</html>
